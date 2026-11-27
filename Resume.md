@@ -53,7 +53,7 @@
   - 与其他同类小模型在相同条件下相比，在精度损失<0.5%的前提下，ROM/Flash占用降低30%以上，并减少运行时RAM使用量。
 
 - **智联网教具系列产品 | STM32 / FreeRTOS / ESP32**
-  - 技术栈：指纹、非侵入式血氧监测、LCD、Flash/SD卡驱动及FatFS控制、蜂鸣器、红外测温、ESP32 Wi-Fi/BLE、摄像头、弹簧电机、MQTT等。
+  - 技术栈：指纹、非侵入式血氧监测、LCD、emWin、Flash/SD卡驱动及FatFS控制、蜂鸣器、红外测温、ESP32 Wi-Fi/BLE、摄像头、弹簧电机、MQTT等。
   - 完成uCOS至FreeRTOS系统迁移、指纹模块驱动替换，以及摄像头+LCD类产品内存使用与分配逻辑重构，缓解RAM占用过多问题。
   - 编写系列产品使用文档，便于教学与维护。
 
@@ -64,6 +64,6 @@
 ## <img src="assets/tools-solid.svg" width="30px"> 技能清单
 
 - 熟练：C/C++、STM32、SPI/I2C、FreeRTOS/uCOS移植、OV5640、PCF8574、LCD、Flash/SD卡等外设开发
-- 掌握：Python、TensorFlow、模型训练/微调、模型量化、模型剪枝、Linux、Shell、Make、CANopen、ESP32 Wi-Fi/BLE/MQTT
+- 掌握：Python、TensorFlow、模型训练/微调、模型量化、模型剪枝、emWin、FatFS、Linux、Shell、Make、CANopen、ESP32 Wi-Fi/BLE/MQTT
 - 有经验：STM32MPU、OpenSTLinux/OpenSTDROID
 - 语言：英语TOEIC 685；日语N2
