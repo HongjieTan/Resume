@@ -22,9 +22,8 @@
 
 - 男，1998.9
 - 求职意向：嵌入式软件工程师 / 边端AI算法工程师
-- 期望薪资：16k-20k
 - 核心方向：STM32 MCU/MPU嵌入式开发，小模型架构设计、量化剪枝与边端部署
-- 个人实践：维护小模型训练主机与Debian NAS，用于模型训练、部署验证及Linux服务实践；STM32MPU、OpenSTLinux/OpenSTDROID安装调试。
+- 个人实践：维护小模型训练主机与Debian NAS，用于模型训练、验证及Linux实践；STM32MPU、OpenSTLinux/OpenSTDROID安装调试。
 
 ## <img src="assets/graduation-cap-solid.svg" width="30px"> 教育经历
 
@@ -50,7 +49,7 @@
   - 技术栈：MobileNetV3骨架、网络浅层替换与结构重设计、模型训练/微调/量化/剪枝；OV5640摄像头、PCF8574 I2C IO扩展、DMA、I2C、LCD。
   - 独立完成课题构思、开题、开发、实验与嵌入式演示全流程。
   - 以MobileNetV3为骨架网络，替换网络浅层部分并重新设计网络结构；量化后集成到STM32H743演示皮肤病分类。
-  - 与其他同类小模型在相同条件下相比，在精度损失<0.5%的前提下，ROM/Flash占用降低30%以上，并减少运行时RAM使用量。
+  - 与其他同类小模型在相同条件下相比，在精度损失<0.5%的前提下，ROM/Flash占用降低20%以上，并减少运行时RAM使用量。
 
 - **智联网教具系列产品 | STM32 / FreeRTOS / ESP32**
   - 技术栈：指纹、非侵入式血氧监测、LCD、emWin、Flash/SD卡驱动及FatFS控制、蜂鸣器、红外测温、ESP32 Wi-Fi/BLE、摄像头、弹簧电机、MQTT等。
@@ -58,7 +57,7 @@
   - 编写系列产品使用文档，便于教学与维护。
 
 - **机器人下位机 | STM32**
-  - 技术栈：PID、SPI、I2C、CANopen、RJ45-串口；碰撞条、无线遥控红外接收器、电机控制器等。
+  - 技术栈：电机PID、SPI、I2C、CANopen、RJ45-串口；碰撞条、无线遥控红外接收器、电机控制器等。
   - 实现下位机控制系统，可接收控制系统指令驱动电机，控制四轮机器人/两轮AGV移动，并在收到碰撞信号时紧急制动。
 
 ## <img src="assets/tools-solid.svg" width="30px"> 技能清单
