@@ -65,4 +65,3 @@
 - 熟练：C/C++、STM32、SPI/I2C、FreeRTOS/uCOS移植、OV5640、PCF8574、LCD、Flash/SD卡等外设开发
 - 掌握：Python、TensorFlow、模型训练/微调、模型量化、模型剪枝、emWin、FatFS、Linux、Shell、Make、CANopen、ESP32 Wi-Fi/BLE/MQTT
 - 有经验：STM32MPU、OpenSTLinux/OpenSTDROID
-- 语言：英语TOEIC 685；日语N2
