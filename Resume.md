@@ -2,66 +2,70 @@
      <h1>谭宏劼</h1>
      <div>
          <span>
-             <img src="assets/phone-solid.svg" width="18px">
+             <img src="assets/phone-solid.svg" width="18">
              18062711141
          </span>
          ·
          <span>
-             <img src="assets/envelope-solid.svg" width="18px">
+             <img src="assets/envelope-solid.svg" width="18">
              hongjietan@outlook.com
          </span>
          ·
          <span>
-             <img src="assets/github-brands.svg" width="18px">
-             <a href="https://github.com/HongjieTan">Hj.Tan</a>
+             <img src="assets/github-brands.svg" width="18">
+             <a href="https://github.com/hjtan9809">Hj.Tan</a>
          </span>
      </div>
  </center>
 
- ## <img src="assets/info-circle-solid.svg" width="30px"> 个人信息
+ ## <img src="assets/info-circle-solid.svg" width="30"> 个人信息
 
-- 男，1998.9
-- 求职意向：嵌入式软件工程师 / 边端AI算法工程师
-- 核心方向：STM32 MCU/MPU嵌入式开发，小模型架构设计、量化剪枝与边端部署
-- 个人实践：维护小模型训练主机与Debian NAS，用于模型训练、验证及Linux实践；STM32MPU、OpenSTLinux/OpenSTDROID安装调试。
+- 男,28
+- 求职意向:嵌入式软件工程师 / 边端AI算法工程师
+- 核心方向:STM32 MCU/MPU嵌入式开发,小模型架构设计,量化剪枝与边端部署
+- 个人优势:正式嵌入式开发经验+硕士边端AI课题，软硬件结合，熟悉RTOS、模型部署、熟练掌握Linux。
 
-## <img src="assets/graduation-cap-solid.svg" width="30px"> 教育经历
+## <img src="assets/graduation-cap-solid.svg" width="30"> 教育经历
 
-- 硕士，熊本大学，信息电气专业，2023.3~2026.3
-- 学士，武汉工商学院，物联网工程专业，2017.9~2021.7
-- 语言：英语TOEIC 685；日语N2
+- 硕士,熊本大学,信息电气专业,2023.03~2026.03
+  - 研究课题：基于STM32的皮肤病识别边端小模型优化与部署
+- 学士,武汉工商学院,物联网工程专业,2017.09~2021.07
+- 英语TOEIC 685,阅读英文文档与论文
+- 日语N2,工作及日常日语交流
 
-## <img src="assets/briefcase-solid.svg" width="30px"> 工作经历
+## <img src="assets/briefcase-solid.svg" width="30"> 工作经历
 
-- **武汉中智讯有限公司 | 智联网教具研发组 | 嵌入式软件工程师 | 2021.9~2022.10**
-  - 接手被解散团队遗留的STM32智联网教具系列6款产品(智能售货机、智能腕表、智能血氧仪等)，完成系统移植、升级与维护。
-  - 将6款产品从uCOS迁移至FreeRTOS，替换新款指纹模块驱动；重构同时含摄像头与LCD产品的内存使用和分配逻辑，解决系统移植后RAM占用过高问题。
-  - 为系列产品编写使用文档，支持教学者使用与后续维护。
+- **武汉中智讯有限公司 | 智联网教具研发组 | 嵌入式软件工程师 | 2021.09~2022.10**
+  - 智联网教具系列产品
 
-- **重庆瑞普机器人研究院 | 嵌入式软件实习生 | 2020.7~2021.4**
-  - 参与电力巡检机器人STM32下位机开发，以及后续AGV下位机控制系统开发。
-  - 基于SPI、I2C、CANopen、RJ45-串口等总线接入碰撞条、无线遥控红外接收器、电机控制器等外围模块。
-  - 实现下位机控制系统：接收控制指令驱动电机，控制四轮机器人/两轮AGV移动；碰撞信号触发紧急制动。
+- **重庆瑞普机器人研究院 | 嵌入式软件实习生 | 2020.07~2021.04**
+  - 机器人下位机
 
-## <img src="assets/project-diagram-solid.svg" width="30px"> 项目经历
+## <img src="assets/project-diagram-solid.svg" width="30"> 项目经历
 
-- **边端AI本地识别皮肤病 | 硕士课题 | TensorFlow + STM32H743**
-  - 技术栈：MobileNetV3骨架、网络浅层替换与结构重设计、模型训练/微调/量化/剪枝；OV5640摄像头、PCF8574 I2C IO扩展、DMA、I2C、LCD。
-  - 独立完成课题构思、开题、开发、实验与嵌入式演示全流程。
-  - 以MobileNetV3为骨架网络，替换网络浅层部分并重新设计网络结构；量化后集成到STM32H743演示皮肤病分类。
-  - 与其他同类小模型在相同条件下相比，在精度损失<0.5%的前提下，ROM/Flash占用降低20%以上，并减少运行时RAM使用量。
+- **<a href="https://github.com/hjtan9809">边端AI本地识别皮肤病</a><img src="assets/github-brands.svg" width="18"> | 硕士课题 | TensorFlow + STM32H743**
+  - 技术栈:MobileNetV3,模型设计,模型训练/微调/量化/剪枝;STM32,DMA及摄像头,LCD等外设开发。
+  - 独立完成课题构思,开题,开发,实验与嵌入式演示全流程。
+  - 以最典型的小模型MobileNetV3为骨架网络,替换网络浅层部分并剪枝网络结构;TFlite量化后通过STM32CubeAI集成到STM32H743演示皮肤病分类。
+  - 与其他同类小模型在相同条件下同样量化后相比,精度损失<0.5%的前提下,ROM/Flash占用降低20%以上,并减少运行时RAM使用量最多10%,推理耗时150ms同比下降最多50%。
 
-- **智联网教具系列产品 | STM32 / FreeRTOS / ESP32**
-  - 技术栈：指纹、非侵入式血氧监测、LCD、emWin、Flash/SD卡驱动及FatFS控制、蜂鸣器、红外测温、ESP32 Wi-Fi/BLE、摄像头、弹簧电机、MQTT等。
-  - 完成uCOS至FreeRTOS系统迁移、指纹模块驱动替换，以及摄像头+LCD类产品内存使用与分配逻辑重构，缓解RAM占用过多问题。
-  - 编写系列产品使用文档，便于教学与维护。
+- **智联网教具系列产品 | STM32 + FreeRTOS + ESP32**
+  - 技术栈:emWin,MQTT,FatFS,ESP32 Wi-Fi/BLE,OV5640摄像头,电机驱动,指纹,非侵入式血氧监测等外设。
+  - 完成系列产品uCOS至FreeRTOS系统迁移,指纹模块等驱动替换,以及摄像头+LCD类产品内存使用与分配逻辑重构,RAM占用降低40%,解决RAM占用溢出的问题。
+  - 输出全套产品运维文档，支撑教学团队使用，降低后续维护成本。
 
-- **机器人下位机 | STM32**
-  - 技术栈：电机PID、SPI、I2C、CANopen、RJ45-串口；碰撞条、无线遥控红外接收器、电机控制器等。
-  - 实现下位机控制系统，可接收控制系统指令驱动电机，控制四轮机器人/两轮AGV移动，并在收到碰撞信号时紧急制动。
+- **机器人下位机 | STM32 + 运动控制**
+  - 技术栈:SPI,I2C,CANopen,RJ45-串口;碰撞条,无线遥控红外接收器,电机控制器等外设。
+  - 实现四轮巡检机器人,两轮AGV运动控制;完成碰撞检测逻辑开发,触发紧急制动保护整机安全,样机完成现场调试验证。
 
-## <img src="assets/tools-solid.svg" width="30px"> 技能清单
+- **<a href="https://github.com/hjtan9809">个人NAS运维及Linux脚本与插件开发</a><img src="assets/github-brands.svg" width="18"> | Shell / Quickshell**
+  - 技术栈:Shall,Quickshell
+  - 日常维护一台基于Debian的NAS机器,用作软路由及数据存储和其他私人服务。
+  - 以openSUSE Tumbleweed最小化安装为起点,两个Shell配置脚本一键配置一套完整可用的桌面Linux。
+  - 为基于Quickshell的桌面外壳开发可以在任务栏实时同步显示LX-music歌词的插件。
 
-- 熟练：C/C++、STM32、SPI/I2C、FreeRTOS/uCOS移植、OV5640、PCF8574、LCD、Flash/SD卡等外设开发
-- 掌握：Python、TensorFlow、模型训练/微调、模型量化、模型剪枝、emWin、FatFS、Linux、Shell、Make、CANopen、ESP32 Wi-Fi/BLE/MQTT
-- 有经验：STM32MPU、OpenSTLinux/OpenSTDROID
+## <img src="assets/tools-solid.svg" width="30"> 技能清单
+
+- 嵌入式C:C/C++,STM32,FreeRTOS,FatFS,摄像头,电机,LCD等外设
+- 图像算法:Python,TensorFlow,模型训练/微调,模型量化/剪枝,Linux,git
+- 有经验:STM32MPU,OpenSTLinux/OpenSTDROID
