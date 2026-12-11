@@ -520,8 +520,11 @@ img[src*="avatar"] {
 }
 
 @media print {
+    /* A4 as an integer number of points. `size: A4` is 595.28pt wide but
+       Firefox rounds the media box up to 596pt and paints only 595.28pt,
+       which is exactly the hairline you saw on the right edge. */
     @page {
-        size: A4;
+        size: 596pt 842pt;
         margin: 0;
     }
 
@@ -540,8 +543,8 @@ img[src*="avatar"] {
     .markdown-preview,
     body > div {
         box-sizing: border-box !important;
-        width: 210mm !important;
-        max-width: 210mm !important;
+        width: 100% !important;
+        max-width: 100% !important;
         min-width: 0 !important;
         margin: 0 !important;
         padding: 12mm 11mm 10mm 11mm !important;
