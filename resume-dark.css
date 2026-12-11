@@ -562,10 +562,12 @@ img[src*="avatar"] {
     }
 }
 
-/* icons are loaded as <img src="*.svg">, so currentColor resolves to black
-   inside the image document — invert them for the dark page */
-/* MPE inlines every local image as a data URI, so match both forms */
-img[src$=".svg"],
-img[src^="data:image/svg+xml"] {
+/* Icons: do NOT recolour them with `filter` here. Firefox rasterises a filtered
+   element at its layout size (16px) and the print engine then upscales that
+   bitmap to 300dpi, which turns the icons into mush. Instead the colour is baked
+   into the SVG source by make-dark.py (currentColor -> #e3e6ea), which keeps
+   them vector. The rule below is only a fallback for a not-yet-inlined
+   <img src="*.svg">; it stays inert on MPE's base64 data URIs. */
+img[src$=".svg"] {
     filter: invert(1) brightness(1.2) opacity(0.78);
 }
